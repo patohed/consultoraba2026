@@ -50,7 +50,12 @@
           <div class="use-case-tag" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.15)); color: #6366f1;">
             <span class="tag-dot" style="background: #6366f1;"></span>
             Business Intelligence
-          </div> group" style="--animation-delay: 0.1s; --card-color: #8b5cf6;">
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Ordenar números -->
+      <div class="use-case-card group" style="--animation-delay: 0.1s; --card-color: #8b5cf6;">
         <div class="card-border-glow"></div>
         <div class="use-case-image-wrapper">
           <div class="use-case-image" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(236, 72, 153, 0.15));">
@@ -73,14 +78,14 @@
             Lo que no se puede medir, no se puede gestionar. Te acompañamos en la gestión para que conozcas todos los datos de tu empresa
           </p>
           <div class="use-case-tag" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(236, 72, 153, 0.15)); color: #8b5cf6;">
-            <span class="tag-dot" style="background: #8b5cf6;"></spane no se puede medir, no se puede gestionar. Te acompañamos en la gestión para que conozcas todos los datos de tu empresa
-          </p>
-          <div class="use-case-tag">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
-            </svg>
+            <span class="tag-dot" style="background: #8b5cf6;"></span>
             Control de Gestión
-          </div> group" style="--animation-delay: 0.2s; --card-color: #ec4899;">
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Procesos desordenados -->
+      <div class="use-case-card group" style="--animation-delay: 0.2s; --card-color: #ec4899;">
         <div class="card-border-glow"></div>
         <div class="use-case-image-wrapper">
           <div class="use-case-image" style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.15), rgba(16, 185, 129, 0.15));">
@@ -103,14 +108,14 @@
             Nuestro punto fuerte es la excelencia operacional. Tenemos un abanico de herramientas y modelos operativos para eficientizar tu día a día
           </p>
           <div class="use-case-tag" style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.15), rgba(16, 185, 129, 0.15)); color: #ec4899;">
-            <span class="tag-dot" style="background: #ec4899;"></spanro punto fuerte es la excelencia operacional. Tenemos un abanico de herramientas y modelos operativos para eficientizar tu día a día
-          </p>
-          <div class="use-case-tag">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
-            </svg>
+            <span class="tag-dot" style="background: #ec4899;"></span>
             Excelencia Operacional
-          </div> group" style="--animation-delay: 0.3s; --card-color: #10b981;">
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Vender más -->
+      <div class="use-case-card group" style="--animation-delay: 0.3s; --card-color: #10b981;">
         <div class="card-border-glow"></div>
         <div class="use-case-image-wrapper">
           <div class="use-case-image" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(99, 102, 241, 0.15));">
@@ -133,12 +138,7 @@
             Trabajamos a la par para que puedas aumentar tus beneficios, ya sea bajando costos, aumentando tus ventas o reduciendo desperdicios
           </p>
           <div class="use-case-tag" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(99, 102, 241, 0.15)); color: #10b981;">
-            <span class="tag-dot" style="background: #10b981;"></spanjamos a la par para que puedas aumentar tus beneficios, ya sea bajando costos, aumentando tus ventas o reduciendo desperdicios
-          </p>
-          <div class="use-case-tag">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-            </svg>
+            <span class="tag-dot" style="background: #10b981;"></span>
             Estrategia Comercial
           </div>
         </div>
@@ -166,7 +166,12 @@
     .use-cases-grid {
       grid-template-columns: repeat(4, 1fr);
       gap: 2rem;
-    }2rem;
+    }
+  }
+
+  .use-case-card {
+    background: white;
+    border-radius: 2rem;
     padding: 2.5rem 2rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.04);
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -186,7 +191,39 @@
     content: '';
     position: absolute;
     inset: 0;
-    background: lin2rem;
+    background: linear-gradient(135deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+  }
+
+  .use-case-card:hover::before {
+    transform: translateX(100%);
+  }
+
+  .use-case-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12), 0 10px 20px rgba(99, 102, 241, 0.08);
+    border-color: var(--card-color);
+  }
+
+  .card-border-glow {
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(135deg, var(--card-color), transparent);
+    border-radius: 2rem;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: -1;
+    filter: blur(10px);
+  }
+
+  .use-case-card:hover .card-border-glow {
+    opacity: 0.3;
+  }
+
+  .use-case-image-wrapper {
+    width: 100%;
+    margin-bottom: 2rem;
     position: relative;
   }
 
@@ -229,7 +266,42 @@
     transition: all 0.5s ease;
     filter: grayscale(0.1);
   }
-35rem;
+
+  .use-case-card:hover .use-case-img {
+    transform: scale(1.15);
+    filter: grayscale(0);
+  }
+
+  .floating-icon {
+    position: absolute;
+    bottom: 10px;
+    right: calc(50% - 110px);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.4s ease;
+    border: 3px solid white;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .use-case-card:hover .floating-icon {
+    transform: scale(1.15) translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  }
+
+  .use-case-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .use-case-title {
+    font-size: 1.35rem;
     font-weight: 800;
     color: var(--color-primary);
     margin-bottom: 1.25rem;
@@ -277,21 +349,13 @@
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    animation: pulse 2s ease-in-out infinitepx 30px rgba(0, 0, 0, 0.25
+    animation: pulse 2s ease-in-out infinite;
   }
 
-  .use-case-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 20px 40px rgba(99, 102, 241, 0.15);
-  }
-
-  .use-case-image-wrapper {
-    width: 100%;
-    margin-bottom: 1.5rem;
-  }
-
-  .use-case-image {
-    width: 200px;40px);
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
     }
     to {
       opacity: 1;
@@ -359,71 +423,7 @@
     }
 
     .use-case-title {
-      font-size: 1.15
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: all 0.3s ease;
-  }
-
-  .use-case-card:hover .use-case-img {
-    transform: scale(1.1);
-  }
-
-  .use-case-content {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .use-case-title {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: var(--color-primary);
-    margin-bottom: 1rem;
-    line-height: 1.4;
-  }
-
-  .use-case-description {
-    font-size: 0.95rem;
-    color: var(--color-text-muted);
-    line-height: 1.6;
-    margin-bottom: 1.5rem;
-  }
-
-  .use-case-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.5rem 1rem;
-    background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1));
-    color: var(--color-accent);
-    border-radius: 2rem;
-    font-size: 0.875rem;
-    font-weight: 600;
-    margin-top: auto;
-  }
-
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @media (max-width: 767px) {
-    .use-case-image {
-      width: 180px;
-      height: 180px;
-    }
-
-    .use-case-title {
-      font-size: 1.1rem;
+      font-size: 1.15rem;
     }
 
     .use-case-description {
