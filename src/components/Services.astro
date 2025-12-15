@@ -1,0 +1,307 @@
+---
+const services = [
+  {
+    title: "Control de Gestión",
+    description: "Implementamos sistemas de control y seguimiento para que puedas monitorear el desempeño de tu organización en tiempo real.",
+    icon: "chart",
+    color: "#6366f1"
+  },
+  {
+    title: "Business Intelligence",
+    description: "Transformamos tus datos en insights accionables mediante dashboards interactivos y reportes automatizados.",
+    icon: "analytics",
+    color: "#8b5cf6"
+  },
+  {
+    title: "Optimización de Procesos",
+    description: "Analizamos y mejoramos tus procesos operativos para maximizar la eficiencia y reducir costos.",
+    icon: "workflow",
+    color: "#ec4899"
+  },
+  {
+    title: "Estrategia Comercial",
+    description: "Desarrollamos estrategias basadas en datos para aumentar tus ventas y mejorar la rentabilidad del negocio.",
+    icon: "growth",
+    color: "#10b981"
+  }
+];
+
+const iconPaths = {
+  chart: "M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z",
+  analytics: "M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z",
+  workflow: "M4 5a1 1 0 011-1h4a1 1 0 011 1v7a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM14 5a1 1 0 011-1h4a1 1 0 011 1v7a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 17a1 1 0 011-1h4a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1v-2zM14 17a1 1 0 011-1h4a1 1 0 011 1v2a1 1 0 01-1 1h-4a1 1 0 01-1-1v-2z",
+  growth: "M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"
+};
+---
+
+<section id="servicios" class="services-section">
+  <div class="container mx-auto px-6">
+    <!-- Section Header -->
+    <div class="text-center mb-20 animate-fadeIn">
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6 bg-primary/10">
+        <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+        <span class="text-sm font-semibold text-primary uppercase tracking-wider">LO QUE HACEMOS</span>
+      </div>
+      
+      <h2 class="section-title">
+        Nuestros <span class="text-gradient-primary">Servicios</span>
+      </h2>
+      
+      <p class="section-description">
+        Soluciones integrales que transforman datos en ventajas competitivas
+      </p>
+    </div>
+    
+    <!-- Services Grid -->
+    <div class="services-grid">
+      {services.map((service, index) => (
+        <div class="service-card" style={`animation-delay: ${index * 100}ms`}>
+          <div class="service-card-inner">
+            <!-- Decorative gradient background -->
+            <div class="service-card-bg"></div>
+            
+            <!-- Icon -->
+            <div class="service-icon-wrapper">
+              <div class="service-icon" style={`background: ${service.color}`}>
+                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={iconPaths[service.icon as keyof typeof iconPaths]} />
+                </svg>
+              </div>
+              
+              <!-- Glow effect -->
+              <div class="service-icon-glow" style={`background: ${service.color}`}></div>
+            </div>
+            
+            <!-- Content -->
+            <div class="service-content">
+              <h3 class="service-title">{service.title}</h3>
+              <p class="service-description">{service.description}</p>
+            </div>
+            
+            <!-- Hover Arrow -->
+            <div class="service-arrow">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+    
+    <!-- CTA Section -->
+    <div class="text-center mt-16 animate-fadeIn">
+      <p class="text-lg text-foreground-muted mb-6">
+        ¿Necesitas una solución personalizada?
+      </p>
+      <a href="#contacto" class="btn btn-primary">
+        Hablemos de tu proyecto
+        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .services-section {
+    background: linear-gradient(180deg, white 0%, #f8fafc 50%, white 100%);
+    padding: 7rem 0;
+  }
+  
+  .section-title {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 800;
+    color: #384259;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+  }
+  
+  .text-gradient-primary {
+    background: linear-gradient(135deg, #384259 0%, #6366f1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .section-description {
+    font-size: clamp(1.125rem, 2vw, 1.25rem);
+    color: #64748b;
+    max-width: 48rem;
+    margin: 0 auto;
+  }
+  
+  .services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 80rem;
+    margin: 0 auto;
+  }
+  
+  @media (min-width: 640px) {
+    .services-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .services-grid {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2.5rem;
+    }
+  }
+  
+  .service-card {
+    animation: fadeIn 0.6s ease-out forwards;
+    opacity: 0;
+  }
+  
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+    }
+  }
+  
+  .service-card-inner {
+    position: relative;
+    height: 100%;
+    background: white;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    overflow: hidden;
+  }
+  
+  .service-card-inner:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  }
+  
+  .service-card-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #384259 0%, #4a5568 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 0;
+  }
+  
+  .service-card-inner:hover .service-card-bg {
+    opacity: 1;
+  }
+  
+  .service-icon-wrapper {
+    position: relative;
+    margin-bottom: 2rem;
+    z-index: 1;
+  }
+  
+  .service-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .service-card-inner:hover .service-icon {
+    transform: scale(1.1) rotate(-5deg);
+    background: white !important;
+  }
+  
+  .service-card-inner:hover .service-icon svg {
+    color: #384259 !important;
+  }
+  
+  .service-icon-glow {
+    position: absolute;
+    inset: 0;
+    border-radius: 1rem;
+    opacity: 0.3;
+    filter: blur(20px);
+    transition: all 0.4s ease;
+  }
+  
+  .service-card-inner:hover .service-icon-glow {
+    opacity: 0.6;
+    transform: scale(1.5);
+  }
+  
+  .service-content {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .service-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #384259;
+    margin-bottom: 1rem;
+    transition: color 0.4s ease;
+  }
+  
+  .service-card-inner:hover .service-title {
+    color: white;
+  }
+  
+  .service-description {
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    color: #64748b;
+    transition: color 0.4s ease;
+  }
+  
+  .service-card-inner:hover .service-description {
+    color: rgba(255, 255, 255, 0.9);
+  }
+  
+  .service-arrow {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: translate(10px, 10px);
+    transition: all 0.4s ease;
+    z-index: 1;
+  }
+  
+  .service-card-inner:hover .service-arrow {
+    opacity: 1;
+    transform: translate(0, 0);
+    background: white;
+  }
+  
+  .service-arrow svg {
+    color: #384259;
+  }
+  
+  .bg-primary\/10 {
+    background-color: rgba(56, 66, 89, 0.1);
+  }
+  
+  .text-primary {
+    color: #384259;
+  }
+  
+  .text-foreground-muted {
+    color: #64748b;
+  }
+</style>
+

@@ -1,0 +1,220 @@
+---
+---
+
+<section class="hero-section relative overflow-hidden">
+  <!-- Patrón de fondo decorativo -->
+  <div class="absolute inset-0 opacity-10">
+    <div class="absolute inset-0" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+  </div>
+  
+  <div class="container mx-auto px-6 relative z-10">
+    <div class="hero-grid">
+      <!-- Content Column -->
+      <div class="hero-content animate-slideInLeft">
+        <div class="inline-block mb-6 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm">
+          <span class="text-sm font-semibold text-white/90 uppercase tracking-wider">Business Intelligence</span>
+        </div>
+        
+        <h1 class="hero-title">
+          La brújula que guía tu negocio hacia la 
+          <span class="text-gradient">eficiencia</span>
+        </h1>
+        
+        <p class="hero-description">
+          Diseñamos soluciones a medida para optimizar tus operaciones administrativas y financieras, eliminando las complicaciones y creando una base sólida para el éxito de tu empresa.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 mt-10">
+          <a href="#contacto" class="btn btn-secondary group">
+            Quiero saber más
+            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+          <a href="#servicios" class="btn btn-outline text-white border-white/30 hover:bg-white hover:text-primary">
+            Ver servicios
+          </a>
+        </div>
+        
+        <!-- Stats rápidos -->
+        <div class="grid grid-cols-3 gap-6 mt-16 pt-10 border-t border-white/20">
+          <div class="text-center">
+            <div class="text-3xl md:text-4xl font-bold text-white mb-1">15+</div>
+            <div class="text-sm text-white/70">Años</div>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl md:text-4xl font-bold text-white mb-1">200+</div>
+            <div class="text-sm text-white/70">Proyectos</div>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl md:text-4xl font-bold text-white mb-1">98%</div>
+            <div class="text-sm text-white/70">Satisfacción</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Image Column -->
+      <div class="hero-image animate-slideInRight">
+        <div class="image-wrapper">
+          <!-- Círculos decorativos -->
+          <div class="absolute top-1/4 -left-10 w-40 h-40 bg-white/5 rounded-full blur-2xl animate-pulse"></div>
+          <div class="absolute bottom-1/4 -right-10 w-60 h-60 bg-white/5 rounded-full blur-3xl" style="animation-delay: 1s;"></div>
+          
+          <!-- Imagen principal -->
+          <div class="relative z-10">
+            <div class="image-glow"></div>
+            <img 
+              src="/images/compass.svg" 
+              alt="Brújula - Guía hacia la eficiencia" 
+              class="relative w-full h-auto drop-shadow-2xl animate-float" 
+            />
+          </div>
+          
+          <!-- Badge flotante -->
+          <div class="floating-badge">
+            <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <div class="ml-3">
+              <div class="text-sm font-bold text-gray-900">Líderes en BI</div>
+              <div class="text-xs text-gray-600">Desde 2009</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Gradiente de transición -->
+  <div class="absolute bottom-0 left-0 right-0 h-24" style="background: linear-gradient(to bottom, transparent, white);"></div>
+</section>
+
+<style>
+  .hero-section {
+    background: linear-gradient(135deg, #384259 0%, #4a5568 100%);
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+  }
+  
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+    max-width: 80rem;
+    margin: 0 auto;
+  }
+  
+  .hero-content {
+    order: 2;
+    color: white;
+  }
+  
+  .hero-title {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: white;
+  }
+  
+  .text-gradient {
+    background: linear-gradient(to right, #ffffff, #e0e7ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .hero-description {
+    font-size: clamp(1.125rem, 2vw, 1.25rem);
+    line-height: 1.7;
+    color: #e2e8f0;
+    max-width: 42rem;
+  }
+  
+  .hero-image {
+    order: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 32rem;
+    aspect-ratio: 1;
+  }
+  
+  .image-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.15), transparent 70%);
+    border-radius: 50%;
+    filter: blur(40px);
+    animation: pulse 3s ease-in-out infinite;
+  }
+  
+  .floating-badge {
+    position: absolute;
+    bottom: 10%;
+    right: -5%;
+    background: white;
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    animation: float 4s ease-in-out infinite;
+    animation-delay: 1s;
+    z-index: 20;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+      transform: translateY(-20px) rotate(-2deg);
+    }
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero-section {
+      padding-top: 6rem;
+      padding-bottom: 4rem;
+      min-height: auto;
+    }
+    
+    .hero-grid {
+      gap: 3rem;
+    }
+    
+    .floating-badge {
+      bottom: 5%;
+      right: 5%;
+      padding: 0.75rem 1rem;
+      font-size: 0.875rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .hero-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+    }
+    
+    .hero-content {
+      order: 1;
+    }
+    
+    .hero-image {
+      order: 2;
+    }
+  }
+</style>
+
